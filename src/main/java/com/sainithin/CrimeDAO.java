@@ -9,7 +9,7 @@ import java.sql.ResultSet;
 public class CrimeDAO {
 	private static final String url="jdbc:mysql://localhost:3306/crimedb";
 	private static final String user="root";
-	private static final String pass="Sainithin@2002";
+	private static final String pass="mysql@123";
 	public static int getCrimeCount(String state, String crimeType)
 	{
 		int total=0;

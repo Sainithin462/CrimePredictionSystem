@@ -1,41 +1,50 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<title>Crime Prediction System</title>
-<link rel="stylesheet" href="/style.css">
+    <meta charset="UTF-8">
+    <title>Crime Prediction System</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<h2> crime Prediction System</h2>
 
-<form action="predict" method= past>
+<div class="container">
 
-State:
-<select name="state">
-<option>Andhra Pradesh</option>
-<option>Karnataka</option>
-<option>Maharashtra</option>
-<option>Tamil Nadu</option>
-<option>Telangana</option>
-<option>Kerala</option>
-<option>Gujarat</option>
-<option>Rajasthan</option>
-<option>Uttar Pradesh</option>
-</select>
-<br>
-Crime Type:
-<select name="crimetype">
-<option>Theft</option>
-<option>Robbery</option>
-<option>Assault</option>
-<option>Kidnapping</option>
-<option>Cyber Crime</option>
+    <h1>Crime Prediction System</h1>
 
-</select>
+    <form action="predict" method="post">
 
-<br>
+        <label>State:</label>
+        <select name="state">
+            <option>Andhra Pradesh</option>
+            <option>Karnataka</option>
+            <option>Maharashtra</option>
+            <option>Tamil Nadu</option>
+            <option>Telangana</option>
+            <option>Kerala</option>
+            <option>Gujarat</option>
+            <option>Rajasthan</option>
+            <option>Uttar Pradesh</option>
+        </select>
 
-<button type="submit">Predict Crime Risk</button>
-</form>
+        <br><br>
+
+        <label>Crime Type:</label>
+        <select name="crimetype">
+            <option>Theft</option>
+            <option>Robbery</option>
+            <option>Assault</option>
+            <option>Kidnapping</option>
+            <option>Cyber Crime</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Predict Crime Risk</button>
+
+    </form>
+
+</div>
+
 </body>
 </html>
